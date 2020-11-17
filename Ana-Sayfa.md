@@ -1,5 +1,6 @@
 # Alopecia Saç Dökülme Önleyici Şampuan
 # Alopecia Anti Hair Loss Herbal Shampoo 300 ml
+![Alopecia Saç Dökülme Önleyici Şampuan](https://www.alopecia.com.tr/assets/images/urunler/alopecia-sac-dokulme-karsiti-sampuan.jpg)
 
 Alopecia Anti Hair Loss Herbal Shampoo 300ml - Alopecia Saç Dökülmesine Karşı Saç Bakım Şampuanı içeriğinde yer alan Procapil ve Saw Palmetto ekstresi sayesinde saçlarınız dökülmesini önlemeye yardımcı olur.
 
